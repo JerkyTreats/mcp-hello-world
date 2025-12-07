@@ -19,7 +19,7 @@ Consider an mcp.json definition of:
 
 This will have the tool show up in LM Studio "Program Integration" and can be used in chat:
 
-
+<img width="1217" height="539" alt="screenshot-2025-12-07_10-47-56" src="https://github.com/user-attachments/assets/99f4a8b7-0af3-4ca2-8e73-1aeb52e07f2f" />
 
 ## Install 
 
